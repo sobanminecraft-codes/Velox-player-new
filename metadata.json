@@ -1,0 +1,6 @@
+{
+  "name": "Velox Player",
+  "description": "Offline local video player with gesture controls, subtitles, bookmarks, folders, playlists, PiP, and audio boost.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

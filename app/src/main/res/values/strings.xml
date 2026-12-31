@@ -1,0 +1,33 @@
+<resources>
+    <string name="app_name">Velox Player</string>
+    <string name="nav_library">Library</string>
+    <string name="nav_folders">Folders</string>
+    <string name="nav_playlists">Playlists</string>
+    <string name="nav_settings">Settings</string>
+    <string name="action_import_videos">Pick Videos</string>
+    <string name="action_open_file">Open File</string>
+    <string name="action_link_folder">Link Folder</string>
+    <string name="empty_library_title">Your offline cinema awaits</string>
+    <string name="empty_library_subtitle">Link a video folder or pick files from your device. Everything plays 100% offline with zero broad storage permissions.</string>
+    <string name="empty_folders_title">No linked folders yet</string>
+    <string name="empty_folders_subtitle">Link Movies, Downloads, or any local folder to browse videos by folder and keep offline playback ready.</string>
+    <string name="empty_playlists_title">Curate your watchlists</string>
+    <string name="empty_playlists_subtitle">Group movies, shows, or tutorials into custom offline playlists with sequential playback.</string>
+    <string name="cd_play_pause">Play or pause</string>
+    <string name="cd_previous_video">Previous video</string>
+    <string name="cd_next_video">Next video</string>
+    <string name="cd_back">Navigate back</string>
+    <string name="cd_favorite">Toggle favorite</string>
+    <string name="cd_bookmark">Add bookmark at current time</string>
+    <string name="cd_rotate">Toggle screen orientation</string>
+    <string name="cd_pip">Enter Picture-in-Picture</string>
+    <string name="cd_lock">Lock player controls</string>
+    <string name="cd_unlock">Unlock player controls</string>
+    <string name="cd_more_options">More options</string>
+    <string name="cd_search">Search videos</string>
+    <string name="cd_sort">Sort videos</string>
+    <string name="cd_view_mode">Toggle grid or list view</string>
+    <string name="cd_add_media">Import local media</string>
+    <string name="cd_rescan_folders">Rescan linked folders</string>
+    <string name="error_playback_generic">Unable to play this video format or URI permission was revoked.</string>
+</resources>
